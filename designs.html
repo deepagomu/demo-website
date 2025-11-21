@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<head>
+    <title>DESIGNS</title>
+</head>
+<style>
+    .header{
+    background-color: cyan;
+    color: red;
+    padding: 20px;
+    text-decoration: none;
+}
+li,h1,ul{
+    display:inline;   
+}
+ul{
+    margin-left: 50%;
+}
+li{
+    padding-right: 30px;
+}
+li:hover{
+    background-color: white;
+    padding: 1%;
+    border-radius: 30%;
+    transition: all 0.2s ease;
+}
+.price
+{
+        background-color: yellow;
+        color: black;
+        display: inline-block;
+    }   
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
+.container div{
+    margin: 10px;
+    flex-basis: 24%;
+    
+}
+.container img:hover{
+    zoom:1.1;
+}
+.contact
+{
+    padding: 30px;
+    background-color: black;
+    color: white;
+    height: 130px;
+}
+/* Mobile screen 600px and below */
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container div {
+        flex-basis: 100%;
+        margin: 15px 0;
+        text-align: center;
+    }
+
+    .header h1 {
+        font-size: 20px;
+        
+    ul {
+        margin-left: 0;
+    }
+        display: block;
+        text-align: center;
+    }
+
+    li {
+        display: block;
+        padding: 10px;
+    }
+
+    .price {
+        font-size: 14px;
+    }
+}
+h2 {
+    animation: colorchange 3s infinite;
+}
+
+@keyframes colorchange {
+    0% { background-color: yellow; }
+    50% { background-color: orange; }
+    100% { background-color: yellow; }
+}
+
+
+</style>
+<body>
+    <nav>
+        <div class="header">
+        <h1>DESIGNS & RATE </h1>
+        <ul>
+        <li><a href="website.html" >HOME </a></li>
+        <li><a href="designs.html" >DESIGNS </a></li>
+        <li><a href="register.html" >REGISTER </a></li>
+        </ul>
+        </nav>
+        </div>
+    <center>
+    <h4 class="price">Low Price | Good Quality | Free Shipping</h4></center>
+    <div class="container">
+
+    <div>
+        <img src="D:\TVK\image.html\IMG20220316215844.jpg" width="300px">
+        <h2>Price:650</h2>
+    </div>
+    <div>
+        <img src="D:\TVK\image.html\InShot_20240224_215646568.jpg" width="300px" height="400px">
+        <h2>Price:450</h2>
+    </div>
+    <div>
+        <img src="D:\TVK\image.html\IMG_20221023_165251.jpg" width="300px" height="400px">
+        <h2>Price:500</h2>
+    </div>
+    <div>
+        <img src="D:\TVK\image.html\Screenshot_2023-12-28-16-06-21-85.jpg" width="300px" height="400px">
+        <h2>Price:700</h2>
+    </div>
+    <div>
+        <img src="D:\TVK\image.html\IMG20240121213319.jpg" width="300px">
+        <h2>Price:550</h2>
+    </div>
+    <div>
+        <img src="D:\TVK\image.html\IMG20240210104618.jpg" width="300px" height="400px">
+        <h2>Price:600</h2>
+    </div>
+    </div>
+
+    
+    <center>
+    <div class="contact">
+        <h1>Contact</h1>
+        <p>+91 9384343595 | deepaveni2002@gmail.com</p>
+    <p>New Colony Street,Tirnelveli</p>
+        </div>
+    </center>
+        
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<head>
+   <title>Registration Form</title>
+   <style>
+    .header{
+    background-color: cyan;
+    color: red;
+    padding: 20px;
+}
+li,h1,ul{
+    display:inline-flex;   
+}
+ul{
+    margin-left: 700px;
+}
+li{
+    padding-right: 40px;
+}
+li:hover{
+    background-color: white;
+    padding: 10px;
+    border-radius: 30px;
+    transition: all 0.2s ease;
+}
+.reg{
+      text-align: center;
+      color: purple;
+}
+.form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 40px;
+            background-color: rgb(240, 191, 240);
+        }
+        .row {
+            margin: 10px;
+        }
+        label {
+            display: inline-block;
+            width: 180px;
+            text-align: right;
+            margin-right: 10px;
+            font-size: 18px;
+        }
+        input {
+            padding: 5px;
+            width: 250px;
+        }
+
+        .contact
+   {
+    padding: 20px;
+    background-color: black;
+    color: white;
+    height: 110px;
+    width: 100%;
+    text-align: center;
+    }
+    .contact h1,p {
+    margin: 7px;   
+}
+@media(max-width: 600px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .header ul {
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;  
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .form {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .row {
+        width: 100%;
+    }
+
+    label {
+        width: 100%;
+        margin-bottom: 5px;
+        font-size: 16px;
+        text-align: left;
+    }
+
+    input {
+        width: 100%;
+        padding: 8px;
+    }
+
+    .contact {
+        width: 100%;
+        padding: 20px 10px;
+    }
+}
+</style>
+</head>
+<body>
+    <nav>
+    <div class="header">
+    <h1>DEEPA DESIGNER </h1>
+    <ul>
+    <li><a href="website.html">HOME </a></li>
+    <li><a href="register.html" >REGISTER </a></li>
+    </ul>
+        </div>
+    </nav>
+    <h2 class="reg">Registration Form</h2>
+
+    <form class="form">
+
+        <div class="row">
+            <label>Name:</label>
+            <input type="text" placeholder="Enter Your Name">
+        </div>
+
+        <div class="row">
+            <label>Email:</label>
+            <input type="text" placeholder="Enter Your Email">
+        </div>
+
+        <div class="row">
+            <label>Address:</label>
+            <input type="text" placeholder="Enter Your Address">
+        </div>
+
+        <div class="row">
+            <label>Appointment Date:</label>
+            <input type="date">
+        </div>
+
+        <div class="row">
+            <label>Delivery Date:</label>
+            <input type="date">
+        </div>
+
+        <div class="row">
+            <label>Mobile Number:</label>
+            <input type="num" placeholder="Enter Your Mobile Number">
+        </div>
+
+        <div class="row">
+            <label>Upload Your Design:</label>
+            <input type="file">
+        </div>
+
+        <div class="row">
+            <input type="submit">
+            <input type="reset">
+        </div>
+    <div class="contact">
+    <h1>Contact</h1>
+    <p>+91 9384343595 | deepaveni2002@gmail.com</p>
+    <p>New Colony Street,Tirnelveli</p>
+    </div>
+</body>
+</html>
